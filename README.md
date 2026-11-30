@@ -114,6 +114,9 @@ Every found module has the following actions:
 	### **WORK IN PROGRESS**
 -->
 ## Changelog
+### **WORK IN PROGRESS**
+* (GermanBluefox) The port of the PCHK server (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)
+
 ### 4.0.0 (2026-11-13)
 * (GermanBluefox) Added concurrency configuration to the test-and-release workflow to cancel outdated runs (#118)
 * (GermanBluefox) Fixed repochecker warnings: size attributes in the configuration, Sentry notice, dependabot cooldown (#132)
