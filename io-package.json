@@ -27,8 +27,21 @@
       "uk": "LCN - Local Control Network",
       "zh-cn": "LCN - Local Control Network"
     },
-    "version": "4.0.0",
+    "version": "4.0.1",
     "news": {
+      "4.0.1": {
+        "en": "The port of the PCHK server (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)",
+        "de": "JS-Controller 8 listet den Port des PCHK-Servers (`native.port`) nicht mehr als Instanz-Port auf (`common.declareUsedResources: false`)",
+        "ru": "Порт сервера PCHK (`native.port`) больше не указан js-controller 8 как порт, используемый экземпляром (`common.declareUsedResources: false`)",
+        "pt": "A porta do servidor PCHK (`native.port`) não é mais listada pelo js-controller 8 como a porta usada pela instância (`common.declareusedResources: false`)",
+        "nl": "De poort van de PCHK-server (`native.port`) wordt door js-controller 8 niet langer vermeld als poort die door de instantie wordt gebruikt (`common.declareUsedResources: false`)",
+        "fr": "Le port du serveur PCHK (`native.port`) n'est plus répertorié par js-controller 8 comme port utilisé par l'instance (`common.DeclarUsedResources : false`)",
+        "it": "La porta del server PCHK (`native.port`) non è più elencata da js-controller 8 come porta usata dall'istanza (`common.declareUsedResources: false`)",
+        "es": "El puerto del servidor PCHK (`native.port`) ya no aparece en js-controller 8 como puerto utilizado por la instancia (`common.declareUsedResources: false`)",
+        "pl": "Port serwera PCHK (`native.port`) nie jest już wymieniany przez js-controller 8 jako port używany przez instancję (`common.declareUsedResources: false ')",
+        "uk": "Порт сервера PCHK (`native.port`) більше не вказано js-controller 8 як порт, який використовується екземпляром (`common.declareusedResources: false`)",
+        "zh-cn": "js-controller 8 不再将 PCHK 服务器的端口（`native.port`）列为实例使用的端口（`common.DeclareUsedResources: false`）"
+      },
       "4.0.0": {
         "en": "Added concurrency configuration to the test-and-release workflow to cancel outdated runs (#118)\nFixed repochecker warnings: size attributes in the configuration, Sentry notice, dependabot cooldown (#132)",
         "de": "Parallelität zum Test-und-Release-Workflow hinzugefügt, um veraltete Läufe abzubrechen (#118)\nRepochecker-Warnungen behoben: Größenattribute in der Konfiguration, Sentry Notice, je nach Abklingzeit (#132)",
@@ -106,19 +119,6 @@
         "pl": "Adapter wymaga teraz node.js >= 22.19.0\nAdapter wymaga teraz kontrolera js->= 6.0.11.\nNaprawiono analizowanie komunikatów o stanie operacji logicznej (SUM). Utworzono nieprawidłowe obiekty, takie jak `Sums.sumsum1000_Undefined`, a adapter wpadł w niekończącą się pętlę z dużym obciążeniem procesora. Nieprawidłowe obiekty są usuwane na początku. Nowe państwa to „SUMS.SUM01”... „SUMS.SUM04”.\nMigracja przepływu pracy GitHub do operacji testowych ioBroker za pomocą zaufanego publikowania npm\nUsunięto nieużywaną zależność `jsonwebtoken` i zmodernizowano kod",
         "uk": "Адаптер вимагає node.js >= 22.19.0 зараз\nДля адаптера зараз потрібен js-контролер >= 6.0.11.\nВиправлено аналіз повідомлень про стан логічної операції (SUM). Були створені недійсні об'єкти на кшталт `sums.sumSum1000_undefined`, і адаптер потрапив у нескінченний цикл з високим навантаженням процесора. Недійсні об'єкти видаляються під час запуску. Новими станами є `SUMS.SUM01`... `ПІДСУМ.СУМА04`.\nПеренесення робочого процесу GitHub до дій тестування IObroker за допомогою надійної публікації npm\nВилучено невикористану залежність `jsonwebtoken` і модернізовано код",
         "zh-cn": "适配器现在需要 node.js >= 22.19.0\n适配器现在需要 js-controller >= 6.0.11。\n修复了逻辑操作 (SUM) 状态消息的解析问题。创建了诸如 “sums.sum1000_Undefined” 之类的无效对象，适配器在 CPU 负载过高的情况下陷入了无休止的循环。启动时会删除无效的对象。新州是 SUMS.SUM01...`SUMS.SUM04`。\n使用 npm 可信发布将 GitHub 工作流程迁移到了 ioBroker 测试操作\n移除了未使用的依赖项 “jsonwebtoken” 并对代码进行了现代化改造"
-      },
-      "3.0.1": {
-        "en": "License was changed to MIT. The adapter is now free of charge.",
-        "de": "Die Lizenz wurde zum MIT geändert. Der Adapter ist jetzt kostenlos.",
-        "ru": "Лицензия была изменена на MIT. Адаптер теперь бесплатный.",
-        "pt": "A licença foi alterada para o MIT. O adaptador agora é gratuito.",
-        "nl": "De licentie is veranderd in MIT. De adapter is nu gratis.",
-        "fr": "La licence a été changée en MIT. L'adaptateur est maintenant gratuit.",
-        "it": "La licenza è stata cambiata in MIT. L'adattatore è ora gratuito.",
-        "es": "La licencia se cambió al MIT. El adaptador es ahora gratuito.",
-        "pl": "Prawo jazdy zostało zmienione na MIT. Adapter jest teraz bezpłatny.",
-        "uk": "Ліцензія змінено до МІТ. Перехідник тепер безкоштовно.",
-        "zh-cn": "执照被改为麻省理工学院。 适配器现在免费."
       }
     },
     "platform": "Javascript/Node.js",

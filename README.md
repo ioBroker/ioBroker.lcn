@@ -114,7 +114,7 @@ Every found module has the following actions:
 	### **WORK IN PROGRESS**
 -->
 ## Changelog
-### **WORK IN PROGRESS**
+### 4.0.1 (2026-11-30)
 * (GermanBluefox) The port of the PCHK server (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)
 
 ### 4.0.0 (2026-11-13)
@@ -134,17 +134,6 @@ Every found module has the following actions:
 
 ### 4.0.0-beta.1 (2026-11-03)
 - (bluefox) Modules in other segments can be scanned: the scan dialog accepts a list of segments (#53)
-
-### 4.0.0-beta.0 (2026-11-03)
-- (bluefox) Breaking change: Adapter requires admin >= 7.8.23 now
-- (bluefox) The adapter was refactored to TypeScript
-- (bluefox) The configuration dialog was migrated to JsonConfig. The modules are scanned and configured in the device manager
-- (bluefox) Fixed: the adapter reconnected to LCN after it was stopped and did not finish the stop correctly
-- (bluefox) Fixed: `ir.lowbat` was never set
-- (bluefox) Fixed: finger sensor codes were written into `ir.serial` instead of `finger.code`
-- (bluefox) Fixed: a failed authentication on LCN-PCHK was not recognized
-- (bluefox) Fixed: regulator states of scanned modules were recreated on every change of the device object
-- (bluefox) Fixed: writing a state, whose object cannot be read, could crash the adapter
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
