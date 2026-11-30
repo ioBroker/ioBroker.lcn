@@ -1,4 +1,7 @@
 # Older changes
+## 4.0.0-beta.1 (2026-11-03)
+- (bluefox) Modules in other segments can be scanned: the scan dialog accepts a list of segments (#53)
+
 ## 4.0.0-beta.0 (2026-11-03)
 - (bluefox) Breaking change: Adapter requires admin >= 7.8.23 now
 - (bluefox) The adapter was refactored to TypeScript

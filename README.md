@@ -114,7 +114,7 @@ Every found module has the following actions:
 	### **WORK IN PROGRESS**
 -->
 ## Changelog
-### **WORK IN PROGRESS**
+### 4.0.2 (2026-11-30)
 * (GermanBluefox) Version 4.0.1 was not published, because its integration tests failed with js-controller 8. This version contains its changes (`@iobroker/testing` 6.3.4)
 
 ### 4.0.1 (2026-11-30)
@@ -134,9 +134,6 @@ Every found module has the following actions:
 - (bluefox) Fixed: variables of modules with a firmware before 170206 (only 3 variables) were not created. These modules must be scanned again (#22)
 - (bluefox) Added option to read the variables of all modules cyclically (#22)
 - (bluefox) Values without the number of the variable are ignored now. Before, the adapter logged an error for `MEASURES.MEASURE`
-
-### 4.0.0-beta.1 (2026-11-03)
-- (bluefox) Modules in other segments can be scanned: the scan dialog accepts a list of segments (#53)
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
